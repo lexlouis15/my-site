@@ -29,13 +29,13 @@ export const profile = {
    * how classmates find something to say hello about.
    */
   funFacts: [
-    "I have travel to 7 countries including Thailand, london, japan, and Dubai",
+    "I have traveled to 7 countries including Thailand, London, Japan, and Dubai",
     "I have gone skydiving before",
   ],
 
   /** One decision you're proud of, in a sentence. */
   decisionImProudOf:
-    "I finally decided to go for my MBA and i am graduating in 2027",
+    "I finally decided to go for my MBA. I am graduating in 2027",
 
   /**
    * Your photo. Replace public/photo.svg with a real photo of you
