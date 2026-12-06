@@ -49,7 +49,21 @@ function classifyStructure(
   naive: number,
   stratified: number
 ): Structure | null {
-  return null;
+  const naiveReal = Math.abs(naive) >= VISIBLE;
+  const stratReal = Math.abs(stratified) >= VISIBLE;
+
+  // Fork: Z was set before X AND it steered X (both facts together)
+  if (facts.zTiming === "before-x" && facts.zInfluencesX) return "fork";
+
+  // Z didn't steer X, so the two effects tell the rest apart:
+  // Pipe: the overall gap is real, but it vanishes within levels of Z
+  if (naiveReal && !stratReal) return "pipe";
+
+  // Collider: no overall gap, but a gap appears within levels of Z
+  if (stratReal && !naiveReal) return "collider";
+
+  // Direct: the gap is real overall and within levels, so Z is a bystander
+  return "direct";
 }
 
 export async function POST(req: Request) {
