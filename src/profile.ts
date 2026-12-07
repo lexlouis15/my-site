@@ -31,6 +31,7 @@ export const profile = {
   funFacts: [
     "I have traveled to 7 countries including Thailand, London, Japan, and Dubai",
     "I have gone skydiving before",
+    "I Graduated from the Pennsylvania State University in 2016 with a Bachelor of Science in Accounting",
   ],
 
   /** One decision you're proud of, in a sentence. */
